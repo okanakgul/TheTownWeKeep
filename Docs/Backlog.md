@@ -8,7 +8,7 @@ These are Jira-style issues tracked in Markdown. Each has a stable key, type, pr
 | [Unity and first playable](Tickets/Unity-and-First-Playable.md) | TWK-010–018 | A Unity project and a complete chapter from returning home through the first trade and recovery. |
 | [UI, animation, and audio](Tickets/UI-Animation-and-Audio.md) | TWK-020–029 | Readable controls and game feedback, moving world elements, sound, and onboarding. |
 | [QA and PC release](Tickets/QA-and-PC-Release.md) | TWK-030–035 | A tested and packaged Windows build and a repeatable patch process. |
-| [Later patches](Tickets/Later-Patches.md) | TWK-040–048 | New restoration and defense content, additional animations, and playable chapter goals. |
+| [Later patches](Tickets/Later-Patches.md) | TWK-040–048, TWK-050–103 | Detailed work for patches 0.2–0.5, plus optional scenarios and settler animation. |
 
 ## Start here
 
@@ -25,4 +25,4 @@ These are Jira-style issues tracked in Markdown. Each has a stable key, type, pr
 - **P0** is needed for asset selection or the first playable. **P1** adds polish to 0.1 and can move to a later build. **P2** is targeted to a later patch.
 - The dependency field lists jobs that must supply something for the ticket to finish. Use it to sequence work that can run in parallel. The source-check work in TWK-002 has started. The other tickets begin in the backlog.
 - A ticket is done when its acceptance criteria can be demonstrated in the relevant scene, build, or checked-in document. Record the outcome with a screenshot, build version, or reproduction steps as appropriate.
-- The [release plan](Playable-Releases.md) defines the player-facing goal for each patch. Before starting a patch, split any large epic tickets into concrete art, implementation, and test issues using the same format.
+- The [release plan](Playable-Releases.md) defines the player-facing goal for each patch. Patch tickets specify the work and observable result. Exact costs, tuning, and asset choices are decisions within those tickets.

@@ -1,10 +1,18 @@
 # Later patch tickets
 
-These are larger issues to split before their patch starts. Each patch adds a playable goal. See [the release plan](../Playable-Releases.md) for the chapter sequence.
+Use these epics to track the playable goals and the linked tickets to carry out the work. The patch sequence is in the [release plan](../Playable-Releases.md).
+
+| Patch or feature | Individual tickets |
+|---|---|
+| 0.2 · Bring people home | [TWK-050–057](Patch-0.2-Bring-People-Home.md) |
+| 0.3 · Turn the mill | [TWK-060–067](Patch-0.3-Turn-the-Mill.md) |
+| 0.4 · Keep the town | [TWK-070–077](Patch-0.4-Keep-the-Town.md) |
+| 0.5 · Build a trading town | [TWK-080–089](Patch-0.5-Build-a-Trading-Town.md) |
+| Optional chapters and settler animation | [TWK-090–103](Optional-Features.md) |
 
 ## TWK-040 — Restore the chapel and welcome returning families
 
-**Type** Epic · **Priority** P2 · **Target** 0.2 · **Depends on** TWK-035
+**Type** Epic · **Priority** P2 · **Target** 0.2 · **Depends on** TWK-057
 
 Model the restored chapel from the existing footprint. Add family arrival visuals and arrival or repair audio, write household requests, and prepare the granary model and capacity UI if storage limits enter this chapter.
 
@@ -12,7 +20,7 @@ Model the restored chapel from the existing footprint. Add family arrival visual
 
 ## TWK-041 — Restore the watermill and open the flour trade
 
-**Type** Epic · **Priority** P2 · **Target** 0.3 · **Depends on** TWK-040
+**Type** Epic · **Priority** P2 · **Target** 0.3 · **Depends on** TWK-067
 
 Create staged mill prefab states, animate the working wheel, and add bakery art, flour and bread icons, sound cues, and the merchant order interface. Verify a route to obtain imported fittings.
 
@@ -20,7 +28,7 @@ Create staged mill prefab states, animate the working wheel, and add bakery art,
 
 ## TWK-042 — Add defense buildings, cues, and upkeep
 
-**Type** Epic · **Priority** P2 · **Target** 0.4 · **Depends on** TWK-041
+**Type** Epic · **Priority** P2 · **Target** 0.4 · **Depends on** TWK-077
 
 Create the watchtower and guard post, the chapel bell upgrade and sound, status icons, and a staffed and unstaffed visual or UI state. Connect recurring visits, the warning and protection display, upkeep, and difficulty settings. Treat guards as an assigned town role for this chapter.
 
@@ -28,7 +36,7 @@ Create the watchtower and guard post, the chapel bell upgrade and sound, status 
 
 ## TWK-043 — Add deliveries, workshops, and the market hall
 
-**Type** Epic · **Priority** P2 · **Target** 0.5 · **Depends on** TWK-042
+**Type** Epic · **Priority** P2 · **Target** 0.5 · **Depends on** TWK-089
 
 Source or model road tiles, a warehouse, cart props, stoneworking and crafting workshops, and the market hall's restoration stages. Add delivery cues and show storage and route issues in building inspection.
 
@@ -44,7 +52,7 @@ Look for villagers that fit the town style at game zoom, verify commercial usage
 
 ## TWK-045 — Integrate visible settlers and work animations
 
-**Type** Task · **Priority** P2 · **Target** After TWK-044 · **Depends on** TWK-044
+**Type** Task · **Priority** P2 · **Target** After TWK-044 · **Depends on** TWK-102
 
 Add walking, carrying, and idle or work visuals to selected buildings. Map animation and movement to visible activity, with simple behavior for distant characters and safe handling of pause, time speed, blocked locations, and saves.
 
@@ -52,7 +60,7 @@ Add walking, carrying, and idle or work visuals to selected buildings. Map anima
 
 ## TWK-046 — Plan a winter and firewood chapter
 
-**Type** Epic · **Priority** P2 · **Target** Later scenario · **Depends on** TWK-035
+**Type** Epic · **Priority** P2 · **Target** Later scenario · **Depends on** TWK-094
 
 Define heat and firewood demand, source winter terrain and roof treatments, build the woodcutter's hut, and add weather and shortage cues. Decide how seasonal visuals are reused across existing buildings.
 
@@ -60,7 +68,7 @@ Define heat and firewood demand, source winter terrain and roof treatments, buil
 
 ## TWK-047 — Prototype salvage and alternate town goals
 
-**Type** Research · **Priority** P2 · **Target** Later scenario · **Depends on** TWK-040
+**Type** Epic · **Priority** P2 · **Target** Later scenario · **Depends on** TWK-097, TWK-101
 
 Test salvage on one named ruin and show how the immediate materials change its later repair costs and appearance. Sketch alternative outcomes for a trading, milling, or welcoming town, with a specific objective before committing to additional art.
 

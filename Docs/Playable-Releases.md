@@ -39,6 +39,8 @@ Start with the [asset evaluation milestone](Backlog.md#start-here). Use a small 
 
 Winter and firewood, salvaging ruins, and alternate town specializations can each become a follow-on scenario when ready. Each patch should deliver a complete new decision and an objective that uses it. Its scope can shrink to preserve that goal and a playable build.
 
+The [later patch backlog](Tickets/Later-Patches.md) links to the individual sourcing, art, animation, audio, interface, implementation, and release tickets for each patch.
+
 ## Patching and saves
 
 - Keep building and resource definitions editable in Unity. Use shared production and restoration logic and stable IDs for content. Keep simulation values separate from the visual prefab so new art and tuning can ship independently.
