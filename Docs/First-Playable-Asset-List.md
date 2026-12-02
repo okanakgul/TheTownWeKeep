@@ -30,6 +30,12 @@ Footprints and apparent widths are starting targets for the art check, measured 
 
 The published listings identify the proposed third-party models and audio as CC0. Pack editions, archive license files, pivots, and material behavior still need to be checked during sourcing and import. The list records the proposed visual use of each asset.
 
+## Assets in the first playable
+
+The project ships an original set of procedural low-poly models under `Assets/TownWeKeep/Runtime/Art`. The available project and download folders contained no matching archives, and the development terminal could not reach the publisher's download site. The Quaternius and KayKit links above therefore remain sourcing references. The project's renderer makes its own buildings, props, landmark states, terrain and boat using a shared timber, plaster, limestone and red-tile palette. The boat, dock boards and stonework share those materials as well.
+
+The ruined and repaired dock and cellar use their existing site footprints. The sawmill blade and watermill wheel have named local pivots. These are the visual attachment points to check if imported art is considered later.
+
 ## What the camera comparison needs to show
 
 - Place the cottage, sawmill, field, broken and repaired dock, and boat together. Capture the normal and closest gameplay views under the same lighting.
