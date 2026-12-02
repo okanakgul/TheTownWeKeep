@@ -13,5 +13,6 @@ The first playable is one complete chapter on one handcrafted map. Shelter the s
 | [Buildings and resources](Docs/Buildings-and-Resources.md) | What each building does, what it takes to build or restore, and when it enters the game. |
 | [Playable releases](Docs/Playable-Releases.md) | The first scenario, patch sequence, implementation order, and playable checks. |
 | [Art and assets](Docs/Art-and-Assets.md) | Visual direction, the asset brief, and how to evaluate and integrate a kit. |
+| [Production backlog](Docs/Backlog.md) | Jira-style tickets for sourcing and integrating assets, implementing the game, testing it, and shipping playable patches. |
 
 This repository contains the design and implementation plan. Scenario lengths, costs, yields, and difficulty modifiers are starting points for playtesting.

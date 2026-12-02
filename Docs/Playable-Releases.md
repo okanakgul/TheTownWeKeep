@@ -11,6 +11,8 @@ Target a complete 20–30 minute first session on one handcrafted map. Treat the
 
 ### Implementation order
 
+Start with the [asset evaluation milestone](Backlog.md#start-here). Use a small Unity scene to test scale, readability, and how to build a landmark in two states. Once that visual baseline is chosen, use the following order for gameplay work while art, animation, audio, and interface tasks continue alongside it.
+
 - **Placement and controls.** Build the map, camera pan and zoom, grid placement, resource display, building inspection, and pause and speed controls.
 - **First production chain.** Staff a logging camp and sawmill, track output in the shared stockpile, and spend the planks to build a cottage. Test this in the normal scenario scene.
 - **Food and population.** Add crop production, consumption, available work slots, arrivals, and shortage feedback. Balance early food, labor, and timber constraints together.
