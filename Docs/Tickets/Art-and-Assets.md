@@ -14,7 +14,7 @@ List the cottage, camp, sawmill, field, stockpile, dock, boat, cellar, visible l
 
 **Type** Research · **Priority** P0 · **Target** Asset evaluation · **Depends on** TWK-001
 
-**Status** In progress. The [first-playable asset list](../First-Playable-Asset-List.md) records the named models and the primary visual direction. Archive inspection and Unity validation are pending.
+**Status** The [first-playable asset list](../First-Playable-Asset-List.md) records the named models and visual direction. The archives were unavailable in this session. The first playable uses original 3D art with a shared palette. Any future pack import still needs archive, license, and camera checks.
 
 | Candidate | What to test |
 |---|---|

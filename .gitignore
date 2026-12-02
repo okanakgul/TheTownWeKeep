@@ -13,6 +13,9 @@
 /.vs/
 /.idea/
 *.csproj
+!/Tests/FirstPlayable/FirstPlayable.csproj
+/Tests/FirstPlayable/bin/
+/Tests/FirstPlayable/obj/
 *.sln
 *.slnx
 *.user

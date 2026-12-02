@@ -6,7 +6,13 @@ The first playable is one complete chapter on one handcrafted map. Shelter the s
 
 ## Unity project
 
-Open the repository folder in Unity Hub with **Unity 6000.3.21f1**. The Unity project lives at the repository root with `Assets`, `Packages`, and `ProjectSettings`. It uses URP and the Input System, and the intended build target is Windows x64. Open [Bootstrap.unity](Assets/Scenes/Bootstrap.unity) for the starting scene.
+Open the repository folder in Unity Hub with **Unity 6000.3.21f1**. The Unity project lives at the repository root with `Assets`, `Packages`, and `ProjectSettings`. It uses URP and the Input System, and the intended build target is Windows x64.
+
+Open [Bootstrap.unity](Assets/Scenes/Bootstrap.unity), enter Play Mode, and start **Return Home**. Pan with WASD, the arrow keys, or the middle mouse button, and zoom with the wheel. Choose a building and left-click dry ground to place it. Left-click a building to inspect it and assign workers. Right-click or press Esc to cancel placement. Esc opens the pause menu when you are outside placement mode.
+
+Start with a field, logging camp, and sawmill. Give each staff after construction so your town can feed itself and make planks. Repair the dock and barter with the merchant to start the warning. Set aside grain or repair the cellar to prepare, then house the first eight settlers and rebuild a two-day food reserve.
+
+The [simulation smoke check](Tests/FirstPlayable/Program.cs) exercises both chapter routes on each difficulty, food-shortage recovery, and save-state round trips. Run it from the repository root with `dotnet run --project Tests/FirstPlayable/FirstPlayable.csproj` and the .NET 8 SDK.
 
 ## Design documents
 

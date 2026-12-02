@@ -28,6 +28,12 @@ Start with the [asset evaluation milestone](Backlog.md#start-here). Use a small 
 - A shortfall explains which supplies were lost and how much is needed to recover. The player can reach chapter completion after a poor visit.
 - Difficulty changes resource and threat outcomes visibly. Each preset has a viable opening and a working first trade.
 
+### 0.1 implementation and verification
+
+The Bootstrap scene is wired to the chapter, including grid placement, workers, food, trade, the soldiers' demand, recovery, local saves, and PC controls. The runtime art and audio are original and follow the village palette. The [asset list](First-Playable-Asset-List.md) records the source candidates and why the first build uses original art.
+
+The [.NET smoke check](../Tests/FirstPlayable/Program.cs) completed a housing-first and a dock-first route on each difficulty. It also checked food-shortage recovery, merchant and visit save states, duplicate payments, and invalid save data. Runtime scripts compiled with warnings treated as errors for the Unity Editor and Windows configurations against the installed Unity version. In-editor visual checks and the Windows package remain pending because the CLI could not connect to Unity's licensing service.
+
 ## Subsequent patches
 
 | Patch | Add | Playable goal |
