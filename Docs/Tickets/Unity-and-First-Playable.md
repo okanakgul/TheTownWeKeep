@@ -8,13 +8,15 @@ Create the Unity project in the repository. Record the editor version, render pi
 
 **Acceptance** A clean checkout opens in the recorded editor, loads an empty test scene and builds a Windows executable. Unity-generated cache files stay out of version control.
 
+**Status** Project sources created at the repository root with Unity 6000.3.21f1, URP 17.3.0, Input System 1.20.0, and a bootstrap scene registered for builds. The editor recognized the project path. Both automated launches exited during Unity license validation with code 198, so opening the scene and building Windows x64 still need to be verified with an active Unity Editor license.
+
 ## TWK-011 — Build the camera and asset test scene
 
 **Type** Task · **Priority** P0 · **Target** Asset evaluation · **Depends on** TWK-010
 
 Create a small riverbank scene template with a scale reference, basic lighting, and the proposed raised game camera. Support mouse and keyboard pan and zoom with representative limits.
 
-**Acceptance** Both candidate scenes can use identical lighting and framing at the default and closest gameplay zoom. The camera can inspect the riverbank and cottages without clipping through the ground.
+**Acceptance** The scene shows the selected village and waterfront assets in consistent lighting and framing at the default and closest gameplay zoom. The camera can inspect the riverbank and cottages without clipping through the ground.
 
 ## TWK-012 — Create the scenario map layout and grid
 

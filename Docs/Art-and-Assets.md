@@ -30,3 +30,5 @@ Use simple silhouettes for initial placement and footprint checks. Add the asset
 4. Pick one primary kit or material palette. Use shared props and material variants to give buildings different roles while keeping the settlement visually coherent. Keep visual models under replaceable prefabs so upgrades preserve building footprints and saves.
 
 Use the [asset sourcing tickets](Tickets/Art-and-Assets.md#twk-002--source-and-check-candidate-packs) for the initial shortlist and Unity comparison. If the prototype warrants custom art, prioritize the ruined and repaired dock, chapel, and mill because those landmarks carry the story.
+
+The [first-playable asset list](First-Playable-Asset-List.md) records the chosen village reference, named models, missing variants, and the requirements for future art replacements.

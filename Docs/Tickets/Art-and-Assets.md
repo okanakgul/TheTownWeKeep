@@ -8,28 +8,30 @@ List the cottage, camp, sawmill, field, stockpile, dock, boat, cellar, visible l
 
 **Acceptance** The list tells a reviewer what must be visible in 0.1, what can ship later, and what the sample scene has to prove.
 
+**Status** Done. See the [first-playable asset list](../First-Playable-Asset-List.md).
+
 ## TWK-002 — Source and check candidate packs
 
 **Type** Research · **Priority** P0 · **Target** Asset evaluation · **Depends on** TWK-001
 
-**Current state** Initial shortlist from the creators' listings. Sample imports and the final kit decision are pending.
+**Status** In progress. The [first-playable asset list](../First-Playable-Asset-List.md) records the named models and the primary visual direction. Archive inspection and Unity validation are pending.
 
 | Candidate | What to test |
 |---|---|
-| [Kenney Fantasy Town Kit](https://kenney.nl/assets/fantasy-town-kit) | CC0 architecture candidate for quick cottage and workshop layouts. Check how well its pieces support damaged roofs and walls. |
-| [Quaternius Medieval Village MegaKit](https://quaternius.itch.io/medieval-village-megakit) | CC0 modular architecture candidate. Start with the free Standard download and check which pieces it actually includes. The creator lists a paid Source edition with a Unity setup. |
-| [Kenney Nature Kit](https://kenney.nl/assets/nature-kit) | CC0 trees, rocks, and foliage to test alongside the primary kit. Check scale and palette at the intended zoom. |
-| [Kenney Watercraft Kit](https://kenney.nl/assets/watercraft-kit) | CC0 boat candidates. Check for a small wooden vessel that suits the setting and can dock at the planned scale. A simple custom hull is the fallback. |
+| [Quaternius Medieval Village Pack](https://poly.pizza/bundle/Medieval-Village-Pack-NsHhjhlrfY) | Primary visual foundation. Check Fantasy House, Fantasy Sawmill, and their matching props. Listed as CC0 in FBX and GLB. |
+| [Quaternius Pirate Kit](https://poly.pizza/bundle/Pirate-kit-0q5ulmIYqQ) | Dock, Dock Broken, and Small Ship are named candidates. Check footprint, mooring, and the wood palette beside the village assets. Listed as CC0 in FBX and glTF. |
+| [Quaternius Ultimate Fantasy RTS](https://poly.pizza/bundle/Ultimate-Fantasy-RTS-nSDjmACoSU) | Storage Shed, Logs, Farm Dirt, Crops, trees, and rocks are available to adapt. Listed as CC0 in FBX and glTF. |
+| [Quaternius Ultimate Crops](https://quaternius.com/packs/ultimatecrops.html) | Optional crop growth meshes. Listed as CC0 in FBX, OBJ, and Blend. |
 
 **Acceptance** Record the creator, exact pack edition, source link, license terms, relevant formats, promising pieces, and gaps. Separate parts checked in downloaded samples from claims on the listing. Flag any purchase or custom work for a later decision.
 
-## TWK-003 — Compare the kits at game scale
+## TWK-003 — Check the selected assets at game scale
 
 **Type** Research · **Priority** P0 · **Target** Asset evaluation · **Depends on** TWK-002, TWK-011
 
-Build the same small riverbank scene with each architecture candidate. Show a cottage, a sawmill or similar workshop, a field, and a dock with damaged and repaired variants. Use the same lighting and camera framing. Record seams, pivot alignment, material cleanup, and how much effort it took to make the two landmark states.
+Build a small riverbank scene using the Medieval Village Pack cottage and sawmill as references. Add a field and both dock states, with the merchant boat alongside. Record scale, seams, pivot alignment, and material changes needed to make the waterfront fit.
 
-**Acceptance** Side-by-side screenshots use the same default and closest gameplay zoom. Each candidate has notes on which buildings read quickly, which parts fit the grid, and which required assets need adapting or making.
+**Acceptance** Screenshots show the selected assets together at the default and closest gameplay zoom. Notes identify which parts fit the grid and style and which need work.
 
 ## TWK-004 — Choose the art baseline
 
